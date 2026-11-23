@@ -156,8 +156,8 @@ MAP
       "ows_abstract"	"Modellerte raster- og vektorkart for bioklimatiske soner, sekjoner og regioner. Utarbeidet av NINA."
       "ows_contactposition"	"Seksjonsleder IT"
  #     "ows_onlineresource"	"http://kart.artsdatabanken.no/WMS/lkm.aspx?"
- #     "ows_onlineresource" "https://wms.test.artsdatabanken.no/?map=lkm"
-      "ows_onlineresource" "http://localhost:8080/lkm_2026"
+      "ows_onlineresource" "https://wms.test.artsdatabanken.no/?map=lkm_2026"
+ #     "ows_onlineresource" "http://localhost:8080/lkm_2026"
       "ows_enable_request"	"*"
       "ows_stateorprovince"	"ST"
       "wms_feature_info_mime_type"	"application/json,text/plain,text/html"
@@ -178,8 +178,8 @@ MAP
       "ows_postcode"	"7010"
 
       #OGCAPI-Features requirements:
-      #"oga_onlineresource" "https://wms.test.artsdatabanken.no/lkm_2026/ogcapi/"
-      "oga_onlineresource" "http://localhost:8080/lkm_2026/ogcapi"
+      "oga_onlineresource" "https://wms.test.artsdatabanken.no/lkm_2026/ogcapi/"
+     # "oga_onlineresource" "http://localhost:8080/lkm_2026/ogcapi"
       "oga_enable_request" "*"
       "oga_html_template_directory" "/etc/mapserver/bin/maps/query/ogcapi/templates/html-plain/"
       "ows_getfeatureinfo_formatlist" "text/plain, Application/json"
