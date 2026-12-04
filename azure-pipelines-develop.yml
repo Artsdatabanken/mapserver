@@ -38,13 +38,6 @@ jobs:
             $(tag)
             develop
 
-      - task: AzureWebAppContainer@1
-        displayName: "Azure Web App on Container Deploy"
-        inputs:
-          azureSubscription: "test-deploy-code"
-          appName: "adb-test-mapserver-as"
-          containers: "artsdatabanken/mapserverazure:$(tag)"
-
       # - task: AzureCLI@2
       #   inputs:
       #     azureSubscription: 'test-deploy-code'
@@ -93,3 +86,10 @@ jobs:
             $IP  
             Remove-AzStorageAccountNetworkRule -ResourceGroupName "adb-test-mapserver-rg" -AccountName "$(storageAccountName)" -IPAddressOrRange "$IP"
           preferredAzurePowerShellVersion: "3.1.0"
+
+      - task: AzureWebAppContainer@1
+        displayName: "Azure Web App on Container Deploy"
+        inputs:
+          azureSubscription: "test-deploy-code"
+          appName: "adb-test-mapserver-as"
+          containers: "artsdatabanken/mapserverazure:$(tag)"
