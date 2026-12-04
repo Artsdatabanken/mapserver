@@ -155,9 +155,8 @@ MAP
       "wms_attribution_title"	"Bioklimatiske soner, seksjoner og regioner."
       "ows_abstract"	"Modellerte raster- og vektorkart for bioklimatiske soner, sekjoner og regioner. Utarbeidet av NINA."
       "ows_contactposition"	"Seksjonsleder IT"
- #     "ows_onlineresource"	"http://kart.artsdatabanken.no/WMS/lkm.aspx?"
       "ows_onlineresource" "https://wms.test.artsdatabanken.no/?map=lkm_2026"
- #     "ows_onlineresource" "http://localhost:8080/lkm_2026"
+  #    "ows_onlineresource" "http://localhost:8080/lkm_2026"
       "ows_enable_request"	"*"
       "ows_stateorprovince"	"ST"
       "wms_feature_info_mime_type"	"application/json,text/plain,text/html"
@@ -217,8 +216,8 @@ MAP
     CONNECTIONTYPE OGR
     CONNECTION "bioklimatiske_seksjoner_2026.gpkg"
     DATA "SELECT fid as gpkg_fid, * FROM seksjoner_copy"
-    HEADER "etc/mapserver/bin/maps/query/lkm_2026_soner_header.html"
-    TEMPLATE "etc/mapserver/bin/maps/query/lkm_2026_soner_body.html"
+    HEADER "/etc/mapserver/bin/maps/query/lkm_2026_seksjoner_header.html"
+    TEMPLATE "/etc/mapserver/bin/maps/query/lkm_2026_seksjoner_body.html"
     PROJECTION
         "init=epsg:25833" # Match your data's projection
     END #Projection
@@ -316,8 +315,8 @@ MAP
     CONNECTIONTYPE OGR
     CONNECTION "bioklimatiske_soner_2026.gpkg"
     DATA "SELECT fid as gpkg_fid, * FROM soner_copy"
-    HEADER "etc/mapserver/bin/maps/query/lkm_2026_soner_header.html"
-    TEMPLATE "etc/mapserver/bin/maps/query/lkm_2026_soner_body.html"
+    HEADER "/etc/mapserver/bin/maps/query/lkm_2026_soner_header.html"
+    TEMPLATE "/etc/mapserver/bin/maps/query/lkm_2026_soner_body.html"
     PROJECTION
         "init=epsg:25833" # Match your data's projection
     END
@@ -437,8 +436,8 @@ MAP
     CONNECTIONTYPE OGR
     CONNECTION "Bioklimatiske_regioner_2026.gpkg"
     DATA "SELECT fid as gpkg_fid, * FROM bioklimatiske_regioner"
-    HEADER "etc/mapserver/bin/maps/query/lkm_2026_soner_header.html"
-    TEMPLATE "etc/mapserver/bin/maps/query/lkm_2026_soner_body.html"
+    HEADER "/etc/mapserver/bin/maps/query/lkm_2026_regioner_header.html"
+    TEMPLATE "/etc/mapserver/bin/maps/query/lkm_2026_regioner_body.html"
     PROJECTION
         "init=epsg:25833" # Match your data's projection
     END
