@@ -214,7 +214,7 @@ MAP
     STATUS ON
     TYPE POLYGON
     CONNECTIONTYPE OGR
-    CONNECTION "bioklimatiske_seksjoner_2026.gpkg"
+    CONNECTION "Bioklimatiske_seksjoner_2026.gpkg"
     DATA "SELECT fid as gpkg_fid, * FROM seksjoner_copy"
     HEADER "/etc/mapserver/bin/maps/query/lkm_2026_seksjoner_header.html"
     TEMPLATE "/etc/mapserver/bin/maps/query/lkm_2026_seksjoner_body.html"
@@ -313,7 +313,7 @@ MAP
     STATUS ON
     TYPE POLYGON
     CONNECTIONTYPE OGR
-    CONNECTION "bioklimatiske_soner_2026.gpkg"
+    CONNECTION "Bioklimatiske_soner_2026.gpkg"
     DATA "SELECT fid as gpkg_fid, * FROM soner_copy"
     HEADER "/etc/mapserver/bin/maps/query/lkm_2026_soner_header.html"
     TEMPLATE "/etc/mapserver/bin/maps/query/lkm_2026_soner_body.html"
