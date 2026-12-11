@@ -203,7 +203,7 @@ MAP
       "gml_featureid" "gpkg_fid"
       "oga_enable" "true"
       "oga_crs_default" "EPSG:25833"
-      "ows_group_title" "Bioklimatiske_seksjoner"
+      "ows_group_title" "Bioklimatiske seksjoner"
       "ows_title" "Bioklimatiske seksjoner"
     END # METADATA
 
