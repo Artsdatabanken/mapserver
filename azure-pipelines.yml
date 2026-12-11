@@ -16,7 +16,7 @@ jobs:
       vmImage: ubuntu-latest
     steps:
       - checkout: self
-        #lfs: true
+        lfs: true
 
       # - task: AzureCLI@2
       #   inputs:
