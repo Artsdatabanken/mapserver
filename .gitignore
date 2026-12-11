@@ -1,0 +1,5 @@
+bin/kartdata/la/data/LA_raster/
+bin/kartdata/la/data/regions.gpkg
+bin/kartdata/la/data/sections.gpkg
+bin/kartdata/la/data/zones.gpkg
+bin/error.log
