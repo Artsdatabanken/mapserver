@@ -152,8 +152,9 @@ MAP
       "mapmanager_version"	"1.3.0.0"
       "wms_attribution_title"	"Bioklimatiske soner, seksjoner og regioner."
       "ows_abstract"	"Modellerte raster- og vektorkart for bioklimatiske soner, seksjoner og regioner. Utarbeidet av NHM."
-      "ows_onlineresource" "https://wms.test.artsdatabanken.no/?map=lkm_2026"
-     # "ows_onlineresource" "http://localhost:8080/lkm_2026"
+     # "ows_onlineresource" "https://wms.test.artsdatabanken.no/?map=lkm_2026"
+     "ows_onlineresource" "https://wms.artsdatabanken.no/?map=lkm_2026"
+      #"ows_onlineresource" "http://localhost:8080/lkm_2026"
       "ows_enable_request"	"*"
       "ows_stateorprovince"	"T"
       "wms_feature_info_mime_type"	"application/json,text/plain,text/html"
@@ -174,8 +175,9 @@ MAP
       "ows_postcode"	"7010"
 
       #OGCAPI-Features requirements:
-      "oga_onlineresource" "https://wms.test.artsdatabanken.no/lkm_2026/ogcapi/"
-     # "oga_onlineresource" "http://localhost:8080/lkm_2026/ogcapi/"
+     # "oga_onlineresource" "https://wms.test.artsdatabanken.no/lkm_2026/ogcapi/"
+      "oga_onlineresource" "https://wms.artsdatabanken.no/lkm_2026/ogcapi/"
+      #"oga_onlineresource" "http://localhost:8080/lkm_2026/ogcapi/"
       "oga_enable_request" "*"
       "oga_html_template_directory" "/etc/mapserver/bin/maps/query/ogcapi/templates/html-plain/"
       "ows_getfeatureinfo_formatlist" "text/plain, Application/json"
